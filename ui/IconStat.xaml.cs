@@ -65,10 +65,10 @@ namespace Tatti3
 
         public uint FieldId
         {
-            get => field;
+            get => this.field;
             set
             {
-                field = value;
+                this.field = value;
                 inited = true;
                 UpdateBinding();
             }

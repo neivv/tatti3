@@ -80,7 +80,7 @@ namespace Tatti3
             set
             {
                 var tokens = value.Split(':');
-                field = ParseUint(tokens[0]);
+                this.field = ParseUint(tokens[0]);
                 bit = ParseUint(tokens[1]);
                 UpdateBinding();
             }

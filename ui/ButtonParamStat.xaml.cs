@@ -97,10 +97,10 @@ namespace Tatti3
         }
         public uint ParamFieldId
         {
-            get => field;
+            get => this.field;
             set
             {
-                field = value;
+                this.field = value;
                 UpdateBinding();
             }
         }

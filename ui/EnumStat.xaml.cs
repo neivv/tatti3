@@ -169,7 +169,7 @@ namespace Tatti3
             set
             {
                 var tokens = value.Split(':');
-                field = ParseUint(tokens[0]);
+                this.field = ParseUint(tokens[0]);
                 if (tokens.Length > 1)
                 {
                     mask = ParseUint(tokens[1]);
